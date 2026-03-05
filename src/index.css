@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+/* Figma design tokens — Elfa V2 */
+:root {
+  /* Surface */
+  --surface-background: #0a0a0a;
+  --surface-primary: #181818;
+  --surface-secondary: #222222;
+
+  /* Content */
+  --content-primary: #f9f9f9;
+  --content-secondary: #b4b4b4;
+  --content-tertiary: #7b7b7b;
+  --content-destructive: #ed4245;
+
+  /* Stroke */
+  --stroke-primary: #292929;
+
+  /* Button */
+  --button-background-primary: #9147ed;
+  --button-content-primary: #f9f9f9;
+  --button-content-secondary: #202020;
+
+  /* Spacing */
+  --spacing-4: 4px;
+  --spacing-8: 8px;
+  --spacing-12: 12px;
+  --spacing-16: 16px;
+
+  /* Radius */
+  --radius-4: 4px;
+  --radius-6: 6px;
+  --radius-8: 8px;
+
+  /* Shadow */
+  --shadow-md: 0px 2px 4px 0px rgba(231, 231, 231, 0.05);
+
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[data-theme="light"] {
+  /* Surface — from Figma */
+  --surface-background: #f9f9f9;
+  --surface-primary: #ffffff;
+  --surface-secondary: #ededed;
+
+  /* Content — from Figma */
+  --content-primary: #202020;
+  --content-secondary: #616161;
+  --content-tertiary: #888888;
+  --content-destructive: #ed4245;
+
+  /* Stroke — from Figma */
+  --stroke-primary: #e5e5e5;
+
+  /* Shadow */
+  --shadow-md: 0px 2px 4px 0px rgba(0, 0, 0, 0.08);
+}
+
+@keyframes dropdown-in {
+  from { opacity: 0; transform: scale(0.95) translateY(-4px); }
+  to   { opacity: 1; transform: scale(1)    translateY(0); }
+}
+
+.dropdown-menu {
+  animation: dropdown-in 0.12s ease-out forwards;
+  transform-origin: top right;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--surface-background);
+  color: var(--content-primary);
+  min-height: 100vh;
+}
